@@ -4,10 +4,10 @@
 
 Motivated Fullstack Developer with a stronger interest in backend development and server-side architecture, while also enjoying building modern and responsive frontend applications.
 
-✔ More interested in working with server logic, APIs, and data handling
-✔ Experience in team projects, including serving as a Team Lead
-✔ Strong communication and problem-solving skills
-✔ Passionate about building scalable backend solutions and clean UI
+<p>✔ More interested in working with server logic, APIs, and data handling</p>
+<p>✔ Experience in team projects, including serving as a Team Lead</p>
+<p>✔ Strong communication and problem-solving skills</p>
+<p>✔ Passionate about building scalable backend solutions and clean UI</p>
 
 Currently looking for my first full-time position or internship, preferably with a focus on backend development, but open to fullstack opportunities.
 <p align="center">
